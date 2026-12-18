@@ -1,0 +1,47 @@
+===================================
+           Linux System health
+===================================
+
+Audit Date and Time:
+Thu Dec 17 12:30:45 PM CST 2026
+
+Hostname:
+kanika-VMware-Virtual-Platform
+
+Operating System:
+  Static hostname: kanika-VMware-Virtual-Platform
+        Icon name: computer-vm
+          Chassis: vm 🖴
+Chassis Asset Tag: No Asset Tag
+       Machine ID: 559508033fb34077a3f7c407c189a3b2
+          Boot ID: 56809fa85031416bad3845e896281e1d
+     AF_VSOCK CID: 2033254580
+   Virtualization: vmware
+ Operating System: Ubuntu 26.04.1 LTS
+           Kernel: Linux 7.0.0-48-generic
+     Architecture: x86-64
+  Hardware Vendor: VMware, Inc.
+   Hardware Model: VMware Virtual Platform
+ Hardware Version: None
+ Firmware Version: 6.00
+    Firmware Date: Tue 2026-02-17
+     Firmware Age: 9month 4w 1d
+
+System uptime:
+ 12:30:45 up  2:10,  1 user,  load average: 0.45, 0.22, 0.08
+
+Memory usage
+               total        used        free      shared  buff/cache   available
+Mem:           5.7Gi       1.3Gi       3.0Gi        17Mi       1.7Gi       4.4Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+Disk usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.2G  2.6M  1.2G   1% /run
+/dev/sda2        40G   12G   26G  31% /
+tmpfs           2.9G     0  2.9G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.9G  8.0K  2.9G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           587M   96K  587M   1% /run/user/1000
+/dev/sr0        6.1G  6.1G     0 100% /run/media/kanika/Ubuntu 26.04.1 LTS amd64
